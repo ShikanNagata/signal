@@ -1,5 +1,5 @@
 {
- "date": "2026-11-26",
+ "date": "2026-11-27",
  "tickers": {
   "WULF": {
    "mom_bucket": "Lv3 急落",
@@ -45,11 +45,11 @@
   },
   "IONQ": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 1
+   "true_count": 2
   },
   "CRCL": {
-   "mom_bucket": "Lv3 急落",
-   "true_count": 1
+   "mom_bucket": "Lv2 加速",
+   "true_count": 2
   },
   "NBIS": {
    "mom_bucket": "Lv3 急落",
