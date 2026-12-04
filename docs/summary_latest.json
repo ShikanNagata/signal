@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "usdjpy": 160.88,
+ "usdjpy": 161.14,
  "tickers": [
   {
    "ticker": "WULF",
@@ -725,10 +725,10 @@
    "dist_pct": -1.7
   },
   "BTC": {
-   "price": 53630.01,
-   "ma200": 71188.45,
+   "price": 51153.62,
+   "ma200": 71055.1,
    "above": false,
-   "dist_pct": -24.7
+   "dist_pct": -28.0
   }
  }
 }
