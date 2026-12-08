@@ -1,60 +1,60 @@
 {
- "date": "2026-12-05",
- "usdjpy": 160.93,
+ "date": "2026-12-08",
+ "usdjpy": 160.5,
  "tickers": [
   {
    "ticker": "WULF",
-   "price": 11.03,
+   "price": 10.6,
    "holding": {
     "qty": 111,
     "avg_cost_usd": 18.78,
-    "pnl_pct": -41.3,
-    "value_usd": 1224,
-    "pnl_usd": -860,
-    "day_change_usd": -208,
-    "day_change_pct": -14.5
+    "pnl_pct": -43.6,
+    "value_usd": 1177,
+    "pnl_usd": -908,
+    "day_change_usd": -48,
+    "day_change_pct": -3.9
    },
    "sell_side": {
-    "mom_bucket": "Lv2 加速",
-    "mom_score": 3,
-    "streak_days": 6,
-    "ret5_pct": 2.4,
-    "drawdown60d_pct": -36.8,
+    "mom_bucket": "Lv3 急落",
+    "mom_score": 8,
+    "streak_days": 1,
+    "ret5_pct": -11.0,
+    "drawdown60d_pct": -39.3,
     "vol_zone": "High"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 0.01,
-     "loss_rate_pct": 54.2,
-     "p10_pct": -17.71,
-     "p_down10_pct": 29.1,
-     "p_down20_pct": 6.1,
-     "mae_med_pct": -10.8,
-     "mae_p10_pct": -22.83,
-     "avg_pnl_usd": 0,
-     "p10_loss_usd": -217
+     "avg_ret_pct": 5.13,
+     "loss_rate_pct": 43.3,
+     "p10_pct": -9.59,
+     "p_down10_pct": 9.4,
+     "p_down20_pct": 2.4,
+     "mae_med_pct": -8.12,
+     "mae_p10_pct": -19.77,
+     "avg_pnl_usd": 60,
+     "p10_loss_usd": -113
     },
     "10d": {
-     "avg_ret_pct": 0.73,
-     "loss_rate_pct": 54.5,
-     "p10_pct": -20.34,
-     "p_down10_pct": 33.7,
-     "p_down20_pct": 11.2,
-     "mae_med_pct": -14.36,
-     "mae_p10_pct": -29.85,
-     "avg_pnl_usd": 9,
-     "p10_loss_usd": -249
+     "avg_ret_pct": 3.99,
+     "loss_rate_pct": 45.2,
+     "p10_pct": -16.65,
+     "p_down10_pct": 28.2,
+     "p_down20_pct": 6.5,
+     "mae_med_pct": -11.0,
+     "mae_p10_pct": -24.77,
+     "avg_pnl_usd": 47,
+     "p10_loss_usd": -196
     },
     "20d": {
-     "avg_ret_pct": 0.32,
-     "loss_rate_pct": 56.7,
-     "p10_pct": -30.1,
-     "p_down10_pct": 45.0,
-     "p_down20_pct": 28.7,
-     "mae_med_pct": -20.62,
-     "mae_p10_pct": -37.2,
-     "avg_pnl_usd": 4,
-     "p10_loss_usd": -369
+     "avg_ret_pct": 2.69,
+     "loss_rate_pct": 50.0,
+     "p10_pct": -23.68,
+     "p_down10_pct": 30.0,
+     "p_down20_pct": 15.0,
+     "mae_med_pct": -16.0,
+     "mae_p10_pct": -31.13,
+     "avg_pnl_usd": 32,
+     "p10_loss_usd": -279
     }
    },
    "buy_outlook_current_bucket": {
@@ -64,8 +64,8 @@
      "worst_pct": -21.95
     },
     "10d": {
-     "avg_ret_pct": -2.8,
-     "win_rate_pct": 42.0,
+     "avg_ret_pct": -2.59,
+     "win_rate_pct": 43.1,
      "worst_pct": -22.03
     },
     "20d": {
@@ -76,74 +76,73 @@
    },
    "signal_lines": {
     "MA5": {
-     "price": 12.33,
-     "dist_pct": 11.8,
-     "broken": true
-    },
-    "MA50": {
-     "price": 12.56,
+     "price": 12.07,
      "dist_pct": 13.9,
      "broken": true
     },
+    "MA50": {
+     "price": 12.46,
+     "dist_pct": 17.5,
+     "broken": true
+    },
     "MA200": {
-     "price": 17.74,
-     "dist_pct": 60.8,
+     "price": 17.72,
+     "dist_pct": 67.2,
      "broken": true
     }
    },
    "buy_side": {
     "bucket": "0/3 底値",
     "sig_score": 0,
-    "rsi": 42.4,
+    "rsi": 43.7,
     "rsi_turn": false,
     "ma5_cross": false,
     "macd_up": false,
     "true_count": 0
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   },
   {
    "ticker": "AMD",
-   "price": 451.14,
+   "price": 428.69,
    "holding": {
     "qty": 17,
     "avg_cost_usd": 275.92,
-    "pnl_pct": 63.5,
-    "value_usd": 7669,
-    "pnl_usd": 2979,
-    "day_change_usd": -668,
-    "day_change_pct": -8.01
+    "pnl_pct": 55.4,
+    "value_usd": 7288,
+    "pnl_usd": 2597,
+    "day_change_usd": -382,
+    "day_change_pct": -4.98
    },
    "sell_side": {
     "mom_bucket": "Lv2 加速",
     "mom_score": 3,
-    "streak_days": 1,
-    "ret5_pct": 6.3,
-    "drawdown60d_pct": -30.5,
-    "vol_zone": "High"
+    "streak_days": 2,
+    "ret5_pct": 0.2,
+    "drawdown60d_pct": -34.0,
+    "vol_zone": "Normal"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 1.16,
-     "loss_rate_pct": 36.8,
-     "p10_pct": -8.53,
+     "avg_ret_pct": 1.15,
+     "loss_rate_pct": 36.6,
+     "p10_pct": -8.38,
      "p_down10_pct": 7.5,
      "p_down20_pct": 1.5,
-     "mae_med_pct": -4.16,
-     "mae_p10_pct": -12.0,
-     "avg_pnl_usd": 89,
-     "p10_loss_usd": -654
+     "mae_med_pct": -4.14,
+     "mae_p10_pct": -11.92,
+     "avg_pnl_usd": 84,
+     "p10_loss_usd": -611
     },
     "10d": {
      "avg_ret_pct": 0.96,
@@ -153,8 +152,8 @@
      "p_down20_pct": 0.8,
      "mae_med_pct": -5.97,
      "mae_p10_pct": -17.28,
-     "avg_pnl_usd": 74,
-     "p10_loss_usd": -814
+     "avg_pnl_usd": 70,
+     "p10_loss_usd": -773
     },
     "20d": {
      "avg_ret_pct": 3.45,
@@ -164,97 +163,96 @@
      "p_down20_pct": 0.8,
      "mae_med_pct": -8.37,
      "mae_p10_pct": -20.43,
-     "avg_pnl_usd": 265,
-     "p10_loss_usd": -1002
+     "avg_pnl_usd": 251,
+     "p10_loss_usd": -953
     }
    },
    "buy_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 3.39,
-     "win_rate_pct": 76.8,
-     "worst_pct": -23.41
+     "avg_ret_pct": 19.27,
+     "win_rate_pct": 100.0,
+     "worst_pct": 0.8
     },
     "10d": {
-     "avg_ret_pct": 3.95,
-     "win_rate_pct": 61.3,
-     "worst_pct": -20.38
+     "avg_ret_pct": 10.99,
+     "win_rate_pct": 100.0,
+     "worst_pct": 1.01
     },
     "20d": {
-     "avg_ret_pct": 12.93,
-     "win_rate_pct": 70.3,
-     "worst_pct": -17.88
+     "avg_ret_pct": 11.56,
+     "win_rate_pct": 100.0,
+     "worst_pct": 11.56
     }
    },
    "signal_lines": {
     "MA5": {
-     "price": 458.16,
-     "dist_pct": 1.6,
+     "price": 458.34,
+     "dist_pct": 6.9,
      "broken": true
     },
     "MA50": {
-     "price": 530.9,
-     "dist_pct": 17.7,
+     "price": 526.86,
+     "dist_pct": 22.9,
      "broken": true
     },
     "MA200": {
-     "price": 440.37,
-     "dist_pct": -2.4,
-     "broken": false
+     "price": 441.51,
+     "dist_pct": 3.0,
+     "broken": true
     }
    },
    "buy_side": {
-    "bucket": "1/3 弱い",
-    "sig_score": 1,
-    "rsi": 39.0,
+    "bucket": "0/3 底値",
+    "sig_score": 0,
+    "rsi": 39.7,
     "rsi_turn": false,
     "ma5_cross": false,
-    "macd_up": true,
-    "true_count": 1
+    "macd_up": false,
+    "true_count": 0
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   },
   {
    "ticker": "MRVL",
-   "price": 151.91,
+   "price": 146.71,
    "holding": {
     "qty": 48,
     "avg_cost_usd": 178.35,
-    "pnl_pct": -14.8,
-    "value_usd": 7292,
-    "pnl_usd": -1269,
-    "day_change_usd": -458,
-    "day_change_pct": -5.91
+    "pnl_pct": -17.7,
+    "value_usd": 7042,
+    "pnl_usd": -1519,
+    "day_change_usd": -250,
+    "day_change_pct": -3.42
    },
    "sell_side": {
     "mom_bucket": "Lv2 加速",
     "mom_score": 3,
-    "streak_days": 6,
-    "ret5_pct": 8.1,
-    "drawdown60d_pct": -47.1,
+    "streak_days": 7,
+    "ret5_pct": 1.2,
+    "drawdown60d_pct": -48.9,
     "vol_zone": "High"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": -0.76,
-     "loss_rate_pct": 51.7,
-     "p10_pct": -12.73,
-     "p_down10_pct": 17.4,
-     "p_down20_pct": 3.4,
-     "mae_med_pct": -5.89,
-     "mae_p10_pct": -17.55,
-     "avg_pnl_usd": -55,
-     "p10_loss_usd": -928
+     "avg_ret_pct": -0.75,
+     "loss_rate_pct": 51.3,
+     "p10_pct": -12.72,
+     "p_down10_pct": 17.3,
+     "p_down20_pct": 3.3,
+     "mae_med_pct": -5.88,
+     "mae_p10_pct": -17.45,
+     "avg_pnl_usd": -53,
+     "p10_loss_usd": -896
     },
     "10d": {
      "avg_ret_pct": -0.02,
@@ -265,7 +263,7 @@
      "mae_med_pct": -8.68,
      "mae_p10_pct": -24.81,
      "avg_pnl_usd": -1,
-     "p10_loss_usd": -1317
+     "p10_loss_usd": -1272
     },
     "20d": {
      "avg_ret_pct": 1.63,
@@ -275,8 +273,8 @@
      "p_down20_pct": 16.3,
      "mae_med_pct": -9.93,
      "mae_p10_pct": -33.18,
-     "avg_pnl_usd": 119,
-     "p10_loss_usd": -1862
+     "avg_pnl_usd": 115,
+     "p10_loss_usd": -1798
     }
    },
    "buy_outlook_current_bucket": {
@@ -286,86 +284,85 @@
      "worst_pct": -22.0
     },
     "10d": {
-     "avg_ret_pct": 3.51,
-     "win_rate_pct": 68.0,
+     "avg_ret_pct": 4.14,
+     "win_rate_pct": 69.2,
      "worst_pct": -15.2
     },
     "20d": {
-     "avg_ret_pct": 16.63,
-     "win_rate_pct": 84.2,
+     "avg_ret_pct": 15.99,
+     "win_rate_pct": 85.0,
      "worst_pct": -10.5
     }
    },
    "signal_lines": {
     "MA5": {
-     "price": 153.18,
-     "dist_pct": 0.8,
+     "price": 153.53,
+     "dist_pct": 4.6,
      "broken": true
     },
     "MA50": {
-     "price": 202.64,
-     "dist_pct": 33.4,
+     "price": 200.33,
+     "dist_pct": 36.5,
      "broken": true
     },
     "MA200": {
-     "price": 191.5,
-     "dist_pct": 26.1,
+     "price": 191.84,
+     "dist_pct": 30.8,
      "broken": true
     }
    },
    "buy_side": {
     "bucket": "0/3 底値",
     "sig_score": 0,
-    "rsi": 47.9,
+    "rsi": 50.6,
     "rsi_turn": false,
     "ma5_cross": false,
     "macd_up": false,
     "true_count": 0
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   },
   {
    "ticker": "IONQ",
-   "price": 30.99,
+   "price": 31.21,
    "holding": {
     "qty": 50,
     "avg_cost_usd": 42.58,
-    "pnl_pct": -27.2,
-    "value_usd": 1550,
-    "pnl_usd": -580,
-    "day_change_usd": -182,
-    "day_change_pct": -10.54
+    "pnl_pct": -26.7,
+    "value_usd": 1560,
+    "pnl_usd": -568,
+    "day_change_usd": 11,
+    "day_change_pct": 0.71
    },
    "sell_side": {
     "mom_bucket": "Lv2 加速",
-    "mom_score": 5,
-    "streak_days": 1,
-    "ret5_pct": 24.1,
-    "drawdown60d_pct": -31.9,
-    "vol_zone": "Ignition"
+    "mom_score": 3,
+    "streak_days": 2,
+    "ret5_pct": 18.8,
+    "drawdown60d_pct": -31.4,
+    "vol_zone": "Active"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 2.72,
-     "loss_rate_pct": 47.9,
-     "p10_pct": -12.93,
-     "p_down10_pct": 17.4,
+     "avg_ret_pct": 2.8,
+     "loss_rate_pct": 47.7,
+     "p10_pct": -12.91,
+     "p_down10_pct": 17.3,
      "p_down20_pct": 5.5,
-     "mae_med_pct": -8.71,
-     "mae_p10_pct": -18.9,
-     "avg_pnl_usd": 42,
-     "p10_loss_usd": -200
+     "mae_med_pct": -8.65,
+     "mae_p10_pct": -18.89,
+     "avg_pnl_usd": 44,
+     "p10_loss_usd": -201
     },
     "10d": {
      "avg_ret_pct": 4.37,
@@ -376,24 +373,24 @@
      "mae_med_pct": -10.8,
      "mae_p10_pct": -27.9,
      "avg_pnl_usd": 68,
-     "p10_loss_usd": -289
+     "p10_loss_usd": -291
     },
     "20d": {
-     "avg_ret_pct": 6.13,
-     "loss_rate_pct": 53.5,
+     "avg_ret_pct": 6.08,
+     "loss_rate_pct": 53.7,
      "p10_pct": -30.4,
-     "p_down10_pct": 31.9,
-     "p_down20_pct": 21.1,
-     "mae_med_pct": -15.23,
-     "mae_p10_pct": -37.71,
+     "p_down10_pct": 31.8,
+     "p_down20_pct": 21.0,
+     "mae_med_pct": -15.28,
+     "mae_p10_pct": -37.8,
      "avg_pnl_usd": 95,
-     "p10_loss_usd": -471
+     "p10_loss_usd": -474
     }
    },
    "buy_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 2.53,
-     "win_rate_pct": 49.5,
+     "avg_ret_pct": 2.69,
+     "win_rate_pct": 50.0,
      "worst_pct": -31.06
     },
     "10d": {
@@ -402,71 +399,70 @@
      "worst_pct": -36.48
     },
     "20d": {
-     "avg_ret_pct": 7.87,
-     "win_rate_pct": 45.7,
+     "avg_ret_pct": 7.74,
+     "win_rate_pct": 45.2,
      "worst_pct": -36.44
     }
    },
    "signal_lines": {
     "MA5": {
-     "price": 29.71,
-     "dist_pct": -4.1,
+     "price": 30.7,
+     "dist_pct": -1.6,
      "broken": false
     },
     "MA50": {
-     "price": 32.54,
-     "dist_pct": 5.0,
+     "price": 32.26,
+     "dist_pct": 3.4,
      "broken": true
     },
     "MA200": {
      "price": 40.6,
-     "dist_pct": 31.0,
+     "dist_pct": 30.1,
      "broken": true
     }
    },
    "buy_side": {
     "bucket": "1/3 弱い",
     "sig_score": 1,
-    "rsi": 53.8,
+    "rsi": 59.4,
     "rsi_turn": false,
     "ma5_cross": false,
     "macd_up": true,
     "true_count": 1
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   },
   {
    "ticker": "CRCL",
-   "price": 44.7,
+   "price": 45.57,
    "holding": null,
    "sell_side": {
     "mom_bucket": "Lv2 加速",
     "mom_score": 5,
-    "streak_days": 1,
-    "ret5_pct": -9.3,
-    "drawdown60d_pct": -54.1,
+    "streak_days": 2,
+    "ret5_pct": -5.7,
+    "drawdown60d_pct": -53.2,
     "vol_zone": "High"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 1.13,
-     "loss_rate_pct": 49.7,
-     "p10_pct": -13.36,
-     "p_down10_pct": 18.2,
-     "p_down20_pct": 1.3,
+     "avg_ret_pct": 1.09,
+     "loss_rate_pct": 50.0,
+     "p10_pct": -13.25,
+     "p_down10_pct": 18.1,
+     "p_down20_pct": 1.2,
      "mae_med_pct": -7.01,
-     "mae_p10_pct": -16.38
+     "mae_p10_pct": -16.3
     },
     "10d": {
      "avg_ret_pct": 2.11,
@@ -478,92 +474,91 @@
      "mae_p10_pct": -23.0
     },
     "20d": {
-     "avg_ret_pct": 5.08,
-     "loss_rate_pct": 52.3,
-     "p10_pct": -30.39,
-     "p_down10_pct": 38.6,
-     "p_down20_pct": 22.2,
-     "mae_med_pct": -12.55,
-     "mae_p10_pct": -36.42
+     "avg_ret_pct": 4.83,
+     "loss_rate_pct": 52.6,
+     "p10_pct": -30.59,
+     "p_down10_pct": 39.0,
+     "p_down20_pct": 22.7,
+     "mae_med_pct": -12.56,
+     "mae_p10_pct": -36.57
     }
    },
    "buy_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": -2.27,
-     "win_rate_pct": 42.2,
+     "avg_ret_pct": -2.33,
+     "win_rate_pct": 41.5,
      "worst_pct": -23.62
     },
     "10d": {
-     "avg_ret_pct": -5.94,
-     "win_rate_pct": 33.3,
+     "avg_ret_pct": -5.91,
+     "win_rate_pct": 32.8,
      "worst_pct": -30.01
     },
     "20d": {
-     "avg_ret_pct": -7.36,
-     "win_rate_pct": 32.0,
+     "avg_ret_pct": -7.86,
+     "win_rate_pct": 31.4,
      "worst_pct": -41.51
     }
    },
    "signal_lines": {
     "MA5": {
-     "price": 47.71,
-     "dist_pct": 6.7,
+     "price": 47.16,
+     "dist_pct": 3.5,
      "broken": true
     },
     "MA50": {
-     "price": 70.94,
-     "dist_pct": 58.7,
+     "price": 70.07,
+     "dist_pct": 53.8,
      "broken": true
     },
     "MA200": {
-     "price": 85.26,
-     "dist_pct": 90.7,
+     "price": 85.17,
+     "dist_pct": 86.9,
      "broken": true
     }
    },
    "buy_side": {
     "bucket": "0/3 底値",
     "sig_score": 0,
-    "rsi": 23.0,
+    "rsi": 29.0,
     "rsi_turn": true,
     "ma5_cross": false,
     "macd_up": false,
     "true_count": 1
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   },
   {
    "ticker": "NBIS",
-   "price": 101.65,
+   "price": 93.71,
    "holding": null,
    "sell_side": {
     "mom_bucket": "Lv2 加速",
     "mom_score": 3,
-    "streak_days": 6,
-    "ret5_pct": 13.6,
-    "drawdown60d_pct": -59.3,
-    "vol_zone": "High"
+    "streak_days": 7,
+    "ret5_pct": -1.7,
+    "drawdown60d_pct": -62.5,
+    "vol_zone": "Normal"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 2.85,
-     "loss_rate_pct": 45.0,
-     "p10_pct": -16.65,
-     "p_down10_pct": 24.8,
+     "avg_ret_pct": 2.82,
+     "loss_rate_pct": 45.3,
+     "p10_pct": -16.57,
+     "p_down10_pct": 24.7,
      "p_down20_pct": 6.7,
-     "mae_med_pct": -8.26,
-     "mae_p10_pct": -22.57
+     "mae_med_pct": -8.14,
+     "mae_p10_pct": -22.55
     },
     "10d": {
      "avg_ret_pct": 6.33,
@@ -591,70 +586,69 @@
      "worst_pct": -29.83
     },
     "10d": {
-     "avg_ret_pct": -13.69,
-     "win_rate_pct": 15.0,
+     "avg_ret_pct": -12.31,
+     "win_rate_pct": 19.0,
      "worst_pct": -37.21
     },
     "20d": {
-     "avg_ret_pct": -29.06,
-     "win_rate_pct": 7.7,
+     "avg_ret_pct": -28.96,
+     "win_rate_pct": 7.1,
      "worst_pct": -48.78
     }
    },
    "signal_lines": {
     "MA5": {
-     "price": 103.56,
-     "dist_pct": 1.9,
+     "price": 103.23,
+     "dist_pct": 10.2,
      "broken": true
     },
     "MA50": {
-     "price": 158.66,
-     "dist_pct": 56.1,
+     "price": 155.79,
+     "dist_pct": 66.2,
      "broken": true
     },
     "MA200": {
-     "price": 179.86,
-     "dist_pct": 76.9,
+     "price": 179.84,
+     "dist_pct": 91.9,
      "broken": true
     }
    },
    "buy_side": {
     "bucket": "0/3 底値",
     "sig_score": 0,
-    "rsi": 43.6,
+    "rsi": 43.9,
     "rsi_turn": false,
     "ma5_cross": false,
-    "macd_up": true,
-    "true_count": 1
+    "macd_up": false,
+    "true_count": 0
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   },
   {
    "ticker": "TXG",
-   "price": 60.79,
+   "price": 59.67,
    "holding": null,
    "sell_side": {
     "mom_bucket": "Lv2 加速",
     "mom_score": 3,
-    "streak_days": 9,
-    "ret5_pct": 7.5,
-    "drawdown60d_pct": -37.8,
+    "streak_days": 10,
+    "ret5_pct": 2.5,
+    "drawdown60d_pct": -39.0,
     "vol_zone": "Normal"
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 0.72,
+     "avg_ret_pct": 0.73,
      "loss_rate_pct": 50.6,
      "p10_pct": -11.62,
      "p_down10_pct": 14.5,
@@ -663,93 +657,92 @@
      "mae_p10_pct": -14.94
     },
     "10d": {
-     "avg_ret_pct": 1.36,
-     "loss_rate_pct": 49.4,
-     "p10_pct": -16.19,
-     "p_down10_pct": 21.4,
+     "avg_ret_pct": 1.42,
+     "loss_rate_pct": 49.1,
+     "p10_pct": -16.23,
+     "p_down10_pct": 21.6,
      "p_down20_pct": 3.0,
-     "mae_med_pct": -8.92,
-     "mae_p10_pct": -22.21
+     "mae_med_pct": -8.88,
+     "mae_p10_pct": -22.22
     },
     "20d": {
-     "avg_ret_pct": 4.78,
-     "loss_rate_pct": 41.6,
-     "p10_pct": -20.98,
-     "p_down10_pct": 23.6,
-     "p_down20_pct": 11.8,
-     "mae_med_pct": -11.67,
-     "mae_p10_pct": -28.37
+     "avg_ret_pct": 4.84,
+     "loss_rate_pct": 41.2,
+     "p10_pct": -21.01,
+     "p_down10_pct": 23.8,
+     "p_down20_pct": 11.9,
+     "mae_med_pct": -11.61,
+     "mae_p10_pct": -28.38
     }
    },
    "buy_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 2.56,
-     "win_rate_pct": 54.2,
-     "worst_pct": -20.18
+     "avg_ret_pct": 3.53,
+     "win_rate_pct": 65.3,
+     "worst_pct": -15.45
     },
     "10d": {
-     "avg_ret_pct": 5.16,
-     "win_rate_pct": 59.8,
-     "worst_pct": -22.44
+     "avg_ret_pct": 4.96,
+     "win_rate_pct": 62.5,
+     "worst_pct": -17.15
     },
     "20d": {
-     "avg_ret_pct": 12.96,
-     "win_rate_pct": 72.6,
-     "worst_pct": -26.5
+     "avg_ret_pct": 10.14,
+     "win_rate_pct": 66.7,
+     "worst_pct": -27.6
     }
    },
    "signal_lines": {
     "MA5": {
-     "price": 59.51,
-     "dist_pct": -2.1,
-     "broken": false
+     "price": 59.8,
+     "dist_pct": 0.2,
+     "broken": true
     },
     "MA50": {
-     "price": 69.55,
-     "dist_pct": 14.4,
+     "price": 69.03,
+     "dist_pct": 15.7,
      "broken": true
     },
     "MA200": {
-     "price": 45.27,
-     "dist_pct": -25.5,
+     "price": 45.47,
+     "dist_pct": -23.8,
      "broken": false
     }
    },
    "buy_side": {
-    "bucket": "2/3 警戒",
-    "sig_score": 2,
-    "rsi": 54.1,
+    "bucket": "1/3 弱い",
+    "sig_score": 1,
+    "rsi": 57.8,
     "rsi_turn": false,
     "ma5_cross": false,
-    "macd_up": true,
-    "true_count": 1
+    "macd_up": false,
+    "true_count": 0
    },
    "sector_breadth_today": {
-    "down": 6,
+    "down": 5,
     "total": 7,
     "down_tickers": [
      "WULF",
      "AMD",
      "MRVL",
-     "IONQ",
-     "CRCL",
-     "NBIS"
+     "NBIS",
+     "TXG"
     ]
    }
   }
  ],
  "regime": {
   "QQQ": {
-   "price": 654.41,
-   "ma200": 684.33,
+   "price": 644.16,
+   "ma200": 684.52,
    "above": false,
-   "dist_pct": -4.4
+   "dist_pct": -5.9
   },
   "BTC": {
-   "price": 44123.69,
-   "ma200": 71019.95,
+   "price": 47620.94,
+   "ma200": 70412.2,
    "above": false,
-   "dist_pct": -37.9
+   "dist_pct": -32.4
   }
  }
 }
