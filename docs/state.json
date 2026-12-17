@@ -1,13 +1,13 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "tickers": {
   "WULF": {
    "mom_bucket": "Lv3 急落",
-   "true_count": 0
+   "true_count": 1
   },
   "AMD": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 0
+   "true_count": 2
   },
   "MRVL": {
    "mom_bucket": "Lv2 加速",
@@ -15,15 +15,15 @@
   },
   "IONQ": {
    "mom_bucket": "Lv3 急落",
-   "true_count": 0
+   "true_count": 1
   },
   "CRCL": {
-   "mom_bucket": "Lv2 加速",
+   "mom_bucket": "Lv3 急落",
    "true_count": 0
   },
   "NBIS": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 0
+   "true_count": 1
   },
   "TXG": {
    "mom_bucket": "Lv2 加速",
@@ -41,7 +41,7 @@
   },
   "MRVL": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 1
+   "true_count": 0
   },
   "IONQ": {
    "mom_bucket": "Lv3 急落",
@@ -52,7 +52,7 @@
    "true_count": 0
   },
   "NBIS": {
-   "mom_bucket": "Lv3 急落",
+   "mom_bucket": "Lv2 加速",
    "true_count": 0
   },
   "TXG": {
