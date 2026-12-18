@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "usdjpy": 162.1,
+ "date": "2026-12-18",
+ "usdjpy": 161.3,
  "tickers": [
   {
    "ticker": "WULF",
@@ -624,47 +624,47 @@
    },
    "hold_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 1.42,
-     "loss_rate_pct": 47.9,
-     "p10_pct": -11.3,
-     "p_down10_pct": 12.1,
+     "avg_ret_pct": 1.54,
+     "loss_rate_pct": 47.6,
+     "p10_pct": -10.83,
+     "p_down10_pct": 11.6,
      "p_down20_pct": 0.6,
-     "mae_med_pct": -5.67,
-     "mae_p10_pct": -14.41
+     "mae_med_pct": -5.66,
+     "mae_p10_pct": -14.28
     },
     "10d": {
-     "avg_ret_pct": 2.95,
-     "loss_rate_pct": 42.5,
-     "p10_pct": -12.88,
-     "p_down10_pct": 17.5,
+     "avg_ret_pct": 3.0,
+     "loss_rate_pct": 42.1,
+     "p10_pct": -12.92,
+     "p_down10_pct": 17.6,
      "p_down20_pct": 2.5,
-     "mae_med_pct": -8.09,
-     "mae_p10_pct": -22.18
+     "mae_med_pct": -8.04,
+     "mae_p10_pct": -22.19
     },
     "20d": {
-     "avg_ret_pct": 5.49,
-     "loss_rate_pct": 37.1,
-     "p10_pct": -21.21,
-     "p_down10_pct": 23.8,
-     "p_down20_pct": 12.6,
-     "mae_med_pct": -10.34,
-     "mae_p10_pct": -28.43
+     "avg_ret_pct": 5.52,
+     "loss_rate_pct": 37.3,
+     "p10_pct": -21.24,
+     "p_down10_pct": 24.0,
+     "p_down20_pct": 12.7,
+     "mae_med_pct": -10.03,
+     "mae_p10_pct": -28.51
     }
    },
    "buy_outlook_current_bucket": {
     "5d": {
-     "avg_ret_pct": 0.08,
-     "win_rate_pct": 50.7,
+     "avg_ret_pct": 0.17,
+     "win_rate_pct": 51.4,
      "worst_pct": -23.07
     },
     "10d": {
-     "avg_ret_pct": -0.25,
-     "win_rate_pct": 50.7,
+     "avg_ret_pct": -0.03,
+     "win_rate_pct": 51.4,
      "worst_pct": -28.49
     },
     "20d": {
-     "avg_ret_pct": 2.51,
-     "win_rate_pct": 42.5,
+     "avg_ret_pct": 2.6,
+     "win_rate_pct": 43.1,
      "worst_pct": -36.94
     }
    },
@@ -711,10 +711,10 @@
    "dist_pct": -6.8
   },
   "BTC": {
-   "price": 44672.81,
-   "ma200": 69271.83,
+   "price": 45307.33,
+   "ma200": 69127.05,
    "above": false,
-   "dist_pct": -35.5
+   "dist_pct": -34.5
   }
  }
 }
