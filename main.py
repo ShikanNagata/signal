@@ -106,6 +106,50 @@ def load_config():
         return json.load(f)
 
 
+def _fill_missing_daily(yf, pd, ticker, df):
+    """OHLCがnullの日足のうち、取引が終わった日のものを1時間足から組み立て直す。
+    Yahooは直近の取引日の日足を、取引終了から半日たってもOHLCがnull（出来高だけ）で返すことがある。
+    次回以降の実行で日足が直っていれば、全期間を取り直すのでこの補完値は上書きされる。"""
+    ohlc = ["Open", "High", "Low", "Close"]
+    bad = df[df[ohlc].isna().any(axis=1)]
+    if bad.empty:
+        return df
+    now_ny = pd.Timestamp.now(tz="America/New_York")
+
+    def closed(d):
+        # 米国の取引終了（16:00 ET）から15分たった日だけを確定扱いにする
+        return d < now_ny.date() or (d == now_ny.date() and now_ny.hour * 60 + now_ny.minute >= 16 * 60 + 15)
+
+    targets = [i for i, d in bad["Date"].items() if closed(d.date())]
+    if not targets:
+        return df
+    try:
+        h = yf.Ticker(ticker).history(period="1mo", interval="1h")
+    except Exception as e:
+        print(f"  ・{ticker}: 1時間足の取得に失敗 ({e})")
+        return df
+    if h is None or h.empty:
+        return df
+    idx = h.index
+    if getattr(idx, "tz", None) is not None:
+        idx = idx.tz_convert("America/New_York")
+    h = h.assign(_d=[x.date() for x in idx]).dropna(subset=ohlc)
+    df = df.copy()
+    for i in targets:
+        d = df.at[i, "Date"].date()
+        g = h[h["_d"] == d]
+        if g.empty:
+            continue
+        df.at[i, "Open"] = float(g["Open"].iloc[0])
+        df.at[i, "High"] = float(g["High"].max())
+        df.at[i, "Low"] = float(g["Low"].min())
+        df.at[i, "Close"] = float(g["Close"].iloc[-1])
+        if pd.isna(df.at[i, "Volume"]) or df.at[i, "Volume"] == 0:
+            df.at[i, "Volume"] = int(g["Volume"].sum())
+        print(f"  ・{ticker}: {d} の日足がnullのため1時間足から補完")
+    return df
+
+
 def update_csvs(cfg):
     """yfinanceで取得してdata/*.csvを上書き。失敗した銘柄は既存CSVを温存。"""
     try:
@@ -124,6 +168,8 @@ def update_csvs(cfg):
             df = df.reset_index()
             df["Date"] = pd.to_datetime(df["Date"]).dt.tz_localize(None)
             df = df[["Date", "Open", "High", "Low", "Close", "Volume"]]
+            # 取引が終わっているのにOHLCがnullの日足は、捨てる前に1時間足から組み立て直す
+            df = _fill_missing_daily(yf, pd, t, df)
             # 未確定の日足を除外。市場クローズ直後はYahoo側でOHLCがnullのまま
             # 出来高だけ入った行が返ることがあり、そのまま書くと終値計算が壊れる。
             before = len(df)
