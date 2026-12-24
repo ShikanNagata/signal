@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "tickers": {
   "WULF": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 0
+   "true_count": 1
   },
   "AMD": {
-   "mom_bucket": "Lv2 加速",
+   "mom_bucket": "Lv1 軟調",
    "true_count": 0
   },
   "MRVL": {
@@ -33,19 +33,19 @@
  "baseline": {
   "WULF": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 1
+   "true_count": 0
   },
   "AMD": {
-   "mom_bucket": "Lv1 軟調",
-   "true_count": 1
+   "mom_bucket": "Lv2 加速",
+   "true_count": 0
   },
   "MRVL": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 1
+   "true_count": 0
   },
   "IONQ": {
-   "mom_bucket": "Lv1 軟調",
-   "true_count": 1
+   "mom_bucket": "Lv2 加速",
+   "true_count": 0
   },
   "CRCL": {
    "mom_bucket": "Lv2 加速",
@@ -57,7 +57,7 @@
   },
   "TXG": {
    "mom_bucket": "Lv2 加速",
-   "true_count": 1
+   "true_count": 0
   }
  }
 }
