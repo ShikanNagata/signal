@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "tickers": {
   "WULF": {
    "mom_bucket": "Lv2 加速",
@@ -36,15 +36,15 @@
    "true_count": 1
   },
   "AMD": {
-   "mom_bucket": "Lv1 軟調",
+   "mom_bucket": "Lv3 急落",
    "true_count": 0
   },
   "MRVL": {
-   "mom_bucket": "Lv2 加速",
+   "mom_bucket": "Lv3 急落",
    "true_count": 0
   },
   "IONQ": {
-   "mom_bucket": "Lv2 加速",
+   "mom_bucket": "Lv3 急落",
    "true_count": 0
   },
   "CRCL": {
@@ -52,7 +52,7 @@
    "true_count": 1
   },
   "NBIS": {
-   "mom_bucket": "Lv2 加速",
+   "mom_bucket": "Lv3 急落",
    "true_count": 0
   },
   "TXG": {
